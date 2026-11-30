@@ -35,7 +35,7 @@ futures-util = "0.3"
 image = { version = "0.25", default-features = false, features = ["bmp", "jpeg", "png", "tiff", "webp"] }
 hound = "3.5"
 lopdf = { version = "=0.47.0", default-features = false }
-printpdf = { version = "0.12.6", default-features = false, features = ["png", "jpeg"] }
+printpdf = { version = "0.13.0", default-features = false, features = ["png", "jpeg"] }
 roxmltree = "=0.21.2"
 pulldown-cmark = "0.13.4"
 reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "multipart", "rustls-tls"] }
